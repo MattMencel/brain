@@ -1,7 +1,7 @@
 # brain's default database: Postgres 18 + ParadeDB pg_search, reachable only from this machine.
 services:
   db:
-    image: paradedb/paradedb:v0.26.3-pg18
+    image: paradedb/paradedb:v0.28.3-pg18
     environment:
       POSTGRES_DB: brain
       POSTGRES_HOST_AUTH_METHOD: trust  # bound to 127.0.0.1 below
